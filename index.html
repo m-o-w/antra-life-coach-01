@@ -117,37 +117,25 @@
     <section id="testimonials" class="testimonials-section section-padding">
         <div class="container center-text">
             <h2>The impact so far</h2>
-            <div class="testimonial-grid mt-4">
-                <div class="testimonial-card">
-                    <p class="quote">"This 7-day reset completely shifted my perspective. I feel lighter and more capable."</p>
-                    <div class="author">
-                        <img src="assets/images/avatar1.png" alt="User 1" class="avatar">
-                        <div class="author-info">
-                            <strong>Sarah T.</strong>
-                            <span>Entrepreneur</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="testimonial-card">
-                    <p class="quote">"I never realized how much my own thoughts were holding me back until this challenge."</p>
-                    <div class="author">
-                        <img src="assets/images/avatar2.png" alt="User 2" class="avatar">
-                        <div class="author-info">
-                            <strong>Mark R.</strong>
-                            <span>Creative Director</span>
-                        </div>
-                    </div>
-                </div>
-                 <div class="testimonial-card">
-                    <p class="quote">"Simple, effective, and deeply transformative. Best investment in myself this year."</p>
-                    <div class="author">
-                        <img src="assets/images/avatar3.png" alt="User 3" class="avatar">
-                        <div class="author-info">
-                            <strong>Priya K.</strong>
-                            <span>Designer</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="testimonial-grid mt-4" id="testimonials-container">
+                <!-- Reviews will be loaded here dynamically from data/reviews.json -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Artwork Section -->
+    <section id="artwork" class="artwork-section section-padding bg-beige">
+        <div class="container center-text">
+            <h2>Last Batch Participants Art Work</h2>
+            <p>A beautiful glimpse into the expressive journeys of our previous cohorts.</p>
+        <div class="marquee-container mt-4" id="artwork-marquee">
+            <div class="marquee-content" id="artwork-original">
+                <!-- To add a new photo, simply copy one of these lines and change the filename to your new image located in assets/images/artwork/ -->
+                <img src="assets/images/artwork/media__1773864993043.jpg" alt="Participant Art Work">
+                <img src="assets/images/artwork/media__1773865050523.jpg" alt="Participant Art Work">
+                <img src="assets/images/artwork/media__1773865081553.jpg" alt="Participant Art Work">
+                <img src="assets/images/artwork/media__1773865099184.jpg" alt="Participant Art Work">
+                <img src="assets/images/artwork/media__1773865114569.jpg" alt="Participant Art Work">
             </div>
         </div>
     </section>
@@ -169,7 +157,7 @@
                     <li>✓ Access to community support</li>
                     <li>✓ Lifetime access to materials</li>
                 </ul>
-                <a href="#" class="btn btn-primary btn-block mt-3">Start My 7-Day Reset</a>
+                <a href="#" class="btn btn-primary btn-block mt-3 checkout-link">Start My 7-Day Reset</a>
                 <p class="guarantee mt-1 text-small">100% Satisfaction Guarantee</p>
             </div>
         </div>
